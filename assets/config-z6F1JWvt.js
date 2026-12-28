@@ -1,0 +1,1 @@
+var e={apiKey:`AIzaSyBmHUaQOo1DIXy9d0G4vTAYAWadJbM9sRg`,authDomain:`kaboomlings.firebaseapp.com`,projectId:`kaboomlings`,storageBucket:`kaboomlings.firebasestorage.app`,messagingSenderId:`781752160535`,appId:`1:781752160535:web:d9231284207007706ae752`,measurementId:`G-BWKHEF88ZL`},t=typeof location<`u`&&!1;export{e as n,t};
